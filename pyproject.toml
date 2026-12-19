@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tstable-lab"
+version = "0.1.0"
+description = "Mo phong t-stable matchings cho bai toan roommates: tau(n)=n-1, chung nhan can duoi loi loi + cap doi vong, thuat toan can tren mutual-top-(n-1), oracle branch-and-bound va heuristic"
+requires-python = ">=3.10"
+
+[tool.setuptools]
+packages = ["tstable_lab"]
